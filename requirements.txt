@@ -1,2 +1,5 @@
 fastapi
-uvicorn[standard]
+uvicorn
+pydantic>=2
+httpx
+pytest
